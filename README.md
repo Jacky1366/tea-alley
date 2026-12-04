@@ -26,6 +26,8 @@ npm run build
 
 Herd serves the app at https://tea-alley.test (secure the site once with `herd secure tea-alley`, or the lock icon in Herd's Sites list). The admin panel is at https://tea-alley.test/admin (manager and admin accounts only; sign in through the normal login page). Use `npm run dev` instead of `npm run build` while working on the frontend.
 
+**SQL dump.** [`database/database.sql`](database/database.sql) is a MySQL 8.4 dump of a fresh `migrate:fresh --seed` with demo orders (schema + data, demo accounts only), which you can load instead of migrating: `mysql -u root tea_alley < database/database.sql`.
+
 ### Real-time updates (Reverb)
 
 The barista board and the order status page update live through [Laravel Reverb](https://reverb.laravel.com). Keep it running in a second terminal while you work:
